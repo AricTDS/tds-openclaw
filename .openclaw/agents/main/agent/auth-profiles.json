@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "profiles": {
+    "qwen-portal:default": {
+      "type": "oauth",
+      "provider": "qwen-portal",
+      "access": "uZn3kx1BsFuzqEEqnWKDSuy5clmZpNGm1uQGRYPqM_o904MlcA9lf4S338M77FTuhhobCfin0mV9eun92SYSCA",
+      "refresh": "yZYQT1pwJC7SW8ah3dG15Z4LN4xtCWza5sNpltoSolloPkdeBJ5wLsE-tV55REqxD77YlEDH98VMh93E8zqQVQ",
+      "expires": 1769885854509
+    }
+  },
+  "lastGood": {
+    "qwen-portal": "qwen-portal:default"
+  },
+  "usageStats": {
+    "qwen-portal:default": {
+      "lastUsed": 1769865339517,
+      "errorCount": 0
+    }
+  }
+}

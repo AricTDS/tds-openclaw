@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "lastTouchedVersion": "2026.1.29",
+    "lastTouchedAt": "2026-02-01T05:05:03.471Z"
+  },
+  "agents": {
+    "defaults": {
+      "workspace": "D:\\clawbot",
+      "compaction": {
+        "mode": "safeguard"
+      },
+      "maxConcurrent": 4,
+      "subagents": {
+        "maxConcurrent": 8
+      }
+    }
+  },
+  "messages": {
+    "ackReactionScope": "group-mentions"
+  },
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto"
+  },
+  "plugins": {
+    "entries": {
+      "feishu": {
+        "enabled": true
+      }
+    }
+  },
+  "gateway": {
+    "mode": "local"
+  },
+  "channels": {
+    "feishu": {
+      "enabled": true,
+      "appId": "cli_a9f4aeb328b81cb0",
+      "appSecret": "sKCqsKUETPSjOyJEadXutfeMQO3A7emf",
+      "domain": "feishu",
+      "groupPolicy": "open"
+    }
+  },
+  "wizard": {
+    "lastRunAt": "2026-02-01T05:05:03.463Z",
+    "lastRunVersion": "2026.1.29",
+    "lastRunCommand": "configure",
+    "lastRunMode": "local"
+  }
+}

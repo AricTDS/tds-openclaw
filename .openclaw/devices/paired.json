@@ -1,0 +1,34 @@
+{
+  "01b67d0e83f848126b07fe3958017ce5cf9e896868a85ec963cde243ef80623c": {
+    "deviceId": "01b67d0e83f848126b07fe3958017ce5cf9e896868a85ec963cde243ef80623c",
+    "publicKey": "DaLJ1Zi--Ig1iSK5k1JC_OMX2AQMqHY2TXfRRP46DaU",
+    "platform": "win32",
+    "clientId": "gateway-client",
+    "clientMode": "ui",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "a21b5b39b691451ba2e62c29bd0553a9",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "createdAtMs": 1769864548850,
+        "lastUsedAtMs": 1769864569308
+      }
+    },
+    "createdAtMs": 1769864548850,
+    "approvedAtMs": 1769864548850,
+    "displayName": "openclaw-tui"
+  }
+}

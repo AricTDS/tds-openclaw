@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "nodeId": "eea8b420-64c2-4e0e-87bd-4bfd4d78ba6d",
+  "displayName": "HCTKD-NZZOTVGUK",
+  "gateway": {
+    "host": "127.0.0.1",
+    "port": 18789,
+    "tls": false
+  }
+}
